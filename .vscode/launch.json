@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Weather App",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/project2.py",
+      "cwd": "${workspaceFolder}",
+      "python": "C:\\Users\\pavan\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+      "console": "integratedTerminal"
+    }
+  ]
+}

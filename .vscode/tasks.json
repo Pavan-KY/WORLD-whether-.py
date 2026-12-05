@@ -1,0 +1,45 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run weather app",
+			"type": "shell",
+			"command": "python",
+			"args": [
+				"project2.py"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Run weather app now",
+			"type": "shell",
+			"command": "python",
+			"args": [
+				"project2.py"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Run weather desktop app",
+			"type": "shell",
+			"command": "python",
+			"args": [
+				"project2.py"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Launch weather application",
+			"type": "shell",
+			"command": "python",
+			"args": [
+				"project2.py"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}

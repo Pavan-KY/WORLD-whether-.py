@@ -1,0 +1,13 @@
+{
+  "temp_unit": "C",
+  "wind_unit": "km/h",
+  "pressure_unit": "hPa",
+  "default_city": "",
+  "saved_cities": [
+    "Kampalapura",
+    "Kerala",
+    "America",
+    "Mysore",
+    "Bengaluru"
+  ]
+}
